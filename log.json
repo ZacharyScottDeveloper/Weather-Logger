@@ -840,5 +840,20 @@
             ]
         }
     ],
-    []
+    [],
+    [
+        {
+            "eventid": 1023877,
+            "eventtype": "DR",
+            "alertlevel": "Orange",
+            "country": "Aruba, , Brazil, Colombia, Costa Rica, , French Guiana, Guyana, Panama, Suriname, Venezuela",
+            "headline": "No headline",
+            "fromdate": "2022-09-21T00:00:00",
+            "todate": "2026-11-14T00:00:00",
+            "coordinates": [
+                -66.675,
+                7.108
+            ]
+        }
+    ]
 ]
